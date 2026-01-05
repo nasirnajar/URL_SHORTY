@@ -23,7 +23,7 @@ const app = express();
 
 const MONGO_URI =
   process.env.MONGO_URI ||
-  "mongodb+srv://nasir:Nation%4012@cluster0.fpsxg7r.mongodb.net/URL-SHORT";
+  "mongodb+srv://nasir:Nation%@cluster0.fpsxg7r.mongodb.net/URL-SHORT";
 
 connectToMongoDB(MONGO_URI).then(() => console.log("Mongodb connected"));
 
@@ -93,3 +93,4 @@ app.get(
 const PORT = 8002;
 
 app.listen(PORT, () => console.log(`Server Started at PORT:${PORT}`));
+
